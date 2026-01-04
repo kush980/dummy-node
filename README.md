@@ -1,1 +1,1 @@
-# dummy-node
+# dummy-node - Practice node application
